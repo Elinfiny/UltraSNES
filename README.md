@@ -12,9 +12,9 @@ Extract the ZIP to a writable folder, launch `UltraSNES.exe` and open your game 
 
 ## Support
 
-[**PayPal**](https://paypal.me/TomescuMarius) · **Crypto:** `infiny$paystring.crypto.com`
+[![PayPal](https://img.shields.io/badge/Support%20via-PayPal-0070ba)](https://paypal.me/TomescuMarius) [![Crypto](https://img.shields.io/badge/Support%20via-Crypto-143c7d)](docs/crypto.md)
 
-Support is optional and carries no paid features or services. For crypto, use a wallet that supports PayString for the selected asset and network.
+Support is optional and carries no paid features or services.
 
 ## Third-party licenses
 
