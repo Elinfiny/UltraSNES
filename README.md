@@ -6,7 +6,7 @@ UltraSNES is a Super Nintendo emulator for Windows x64. Games and ROMs are not i
 
 ## Download
 
-[Download the Windows x64 portable ZIP](https://github.com/Elinfiny/UltraSNES/releases/download/v1.00/UltraSNES-v1.00-x64-portabil.zip) · [Release notes, checksums and source](https://github.com/Elinfiny/UltraSNES/releases/tag/v1.00)
+[Download the Windows x64 portable ZIP](https://github.com/Elinfiny/UltraSNES/releases/download/v1.00/UltraSNES-v1.00-x64-portabil.zip) · ![Windows x64 downloads](https://img.shields.io/github/downloads/Elinfiny/UltraSNES/v1.00/UltraSNES-v1.00-x64-portabil.zip?displayAssetName=false&label=Windows%20x64%20downloads) · [Release notes, checksums and source](https://github.com/Elinfiny/UltraSNES/releases/tag/v1.00)
 
 ## Quick start
 
